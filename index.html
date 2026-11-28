@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Antonio Macedo Villegas</title>
-<meta name="description" content="Ricardo Antonio Macedo Villegas: estudiante de Economía y Sociología en la PUCP. Proyectos de análisis de datos con Python.">
+<meta name="description" content="Ricardo Antonio Macedo Villegas: estudiante de Economía y egresado de Sociología de la PUCP. Proyectos de análisis de datos con Python.">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -15,11 +15,12 @@
     <div>
       <p class="kicker">Economía · Sociología · Datos</p>
       <h1>Ricardo Antonio Macedo Villegas</h1>
-      <p class="bio">Estudiante de Economía y Sociólogo por la PUCP. Me interesan la política fiscal, la desigualdad y el uso de datos abiertos y Python para el análisis económico.</p>
+      <p class="bio">Estudiante de Economía y egresado de Sociología de la PUCP. Me interesan la política fiscal, la desigualdad y el uso de datos abiertos y Python para el análisis económico.</p>
       <nav class="links" aria-label="Enlaces">
         <a class="btn" href="https://github.com/AntonioMacedo17" target="_blank" rel="noopener">GitHub</a>
         <a class="btn" href="https://www.linkedin.com/in/antonio-macedo-villegas-387908297/" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="btn btn-accent" href="assets/docs/cv-v2.pdf" download>Descargar CV (PDF)</a>
+        <a class="btn" href="mailto:antonio.macedo@pucp.edu.pe">Correo</a>
+        <a class="btn btn-accent" href="assets/docs/cv-v3.pdf" download>Descargar CV (PDF)</a>
       </nav>
       <nav class="atajos" aria-label="Secciones">
         <a href="#proyectos">Proyectos</a> · <a href="#demo">Dashboard interactivo</a> · <a href="#publicaciones">Publicaciones</a>
@@ -35,11 +36,37 @@
     <div class="cards">
 
       <article class="card">
+        <img src="assets/img/tarea4.png" alt="Gráfico de la inflación de Lima y la variación del PBI del Perú entre 2020 y 2024, con datos del BCRP" loading="lazy">
+        <div class="card-body">
+          <h3>Agente de investigación: MCP del BCRP + ENAHO 2024</h3>
+          <p class="pregunta">¿En qué contexto macroeconómico llegó el Perú a 2024 y qué tan desigual era su pobreza monetaria?</p>
+          <p>Servidor MCP propio para la API del BCRP y skills que limpian, grafican y mapean la ENAHO 2024. Pobreza nacional de 27,53&nbsp;%, validada contra la cifra oficial; rural 39,44&nbsp;% frente a urbana 24,74&nbsp;%. Claude Code respondió bien 9/10 preguntas con el MCP y las skills, frente a 2/10 sin ellos.</p>
+          <p class="card-links">
+            <a href="https://github.com/AntonioMacedo17/Python_Intermedio_2026/blob/main/tarea_4/informes/informe_final.md" target="_blank" rel="noopener">Informe</a>
+            <a href="https://github.com/AntonioMacedo17/Python_Intermedio_2026/tree/main/tarea_4" target="_blank" rel="noopener">Repositorio</a>
+          </p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="assets/img/cifraverificada.png" alt="Captura de CifraVerificada: la frase «La pobreza en el Perú llegó a 20&nbsp;% en 2024» recibe el veredicto INCORRECTA frente al dato oficial de 27,53&nbsp;%" loading="lazy">
+        <div class="card-body">
+          <h3>CifraVerificada</h3>
+          <p class="pregunta">¿Es correcta una cifra económica o social del debate público peruano según los datos oficiales del BCRP y del INEI?</p>
+          <p>La IA solo interpreta la frase; Python trae el dato oficial, lo compara y muestra el veredicto y la fuente. Cubre 6 series del BCRP y la pobreza de la ENAHO, con 60 pruebas en pytest.</p>
+          <p class="card-links">
+            <a href="https://cifraverificada.streamlit.app" target="_blank" rel="noopener">App</a>
+            <a href="https://github.com/AntonioMacedo17/cifraverificada" target="_blank" rel="noopener">Repositorio</a>
+          </p>
+        </div>
+      </article>
+
+      <article class="card">
         <img src="assets/img/tarea3.png" alt="Portada del dashboard con los indicadores principales" loading="lazy">
         <div class="card-body">
           <h3>¿Quién financia al Estado peruano?</h3>
           <p class="pregunta">¿Cómo se compara la estructura tributaria del Perú con la de América Latina, la OCDE y los países nórdicos (2000–2024), y cómo se asocia con la desigualdad y el gasto social?</p>
-          <p>En 2023 la presión tributaria del Perú fue 16,7 % del PIB (ALC: 21,5 %; OCDE: 33,7 %). La renta de personas recauda solo 1,76 % del PIB y el IGV recauda 3,6 veces más que ella.</p>
+          <p>En 2023 la presión tributaria del Perú fue 16,7&nbsp;% del PIB (ALC: 21,5&nbsp;%; OCDE: 33,7&nbsp;%). La renta de personas recauda solo 1,76&nbsp;% del PIB y el IGV recauda 3,6 veces más que ella.</p>
           <p class="card-links">
             <a href="https://antoniomacedo17.github.io/Python_Intermedio_2026/" target="_blank" rel="noopener">Dashboard</a>
             <a href="https://github.com/AntonioMacedo17/Python_Intermedio_2026/tree/main/tarea_3" target="_blank" rel="noopener">Repositorio</a>
@@ -53,9 +80,9 @@
         <div class="card-body">
           <h3>¿A quién afectan los incendios en el Perú?</h3>
           <p class="pregunta">¿Cuántas personas viven a 1, 3 y 5 km de los incendios activos de la semana (14–21 oct 2026), dónde están y cuánto se quemó en Mazamari?</p>
-          <p>827 672 personas (2,31 % del Perú) viven a 5 km o menos de alguno de los 327 incendios activos; Junín reúne 147 623. En Mazamari se quemaron 112 ha con severidad moderada o alta.</p>
+          <p>827 672 personas (2,31&nbsp;% del Perú) viven a 5 km o menos de alguno de los 327 incendios activos; Junín reúne 147 623. En Mazamari se quemaron 112 ha con severidad moderada o alta.</p>
           <p class="card-links">
-            <a href="https://raw.githack.com/AntonioMacedo17/Python_Intermedio_2026/main/tarea_3_1/dashboard/index.html" target="_blank" rel="noopener">Reportaje interactivo</a>
+            <a href="https://antoniomacedo17.github.io/Python_Intermedio_2026/incendios/" target="_blank" rel="noopener">Reportaje interactivo</a>
             <a href="https://github.com/AntonioMacedo17/Python_Intermedio_2026/tree/main/tarea_3_1" target="_blank" rel="noopener">Repositorio</a>
           </p>
         </div>
@@ -97,6 +124,7 @@
 
 <footer class="wrap pie">
   <p>© 2026 Antonio Macedo Villegas · Sitio hecho con HTML y CSS, publicado en GitHub Pages.</p>
+  <p>Proyectos desarrollados con asistencia de IA (Claude Code); las cifras se verifican contra fuentes oficiales.</p>
 </footer>
 
 </body>

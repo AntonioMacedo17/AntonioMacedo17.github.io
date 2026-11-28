@@ -2,7 +2,7 @@
 
 Sitio personal de Antonio Macedo Villegas: https://antoniomacedo17.github.io
 
-Es un sitio estático (HTML + CSS, sin Jekyll) publicado con GitHub Pages desde la rama `main`. Reúne mi presentación, tres proyectos del Diplomado QLAB (Python Intermedio 2026), una demo del dashboard de la Tarea 3 y mis publicaciones.
+Es un sitio estático (HTML + CSS, sin Jekyll) publicado con GitHub Pages desde la rama `main`. Reúne mi presentación, cinco proyectos de análisis de datos (Diplomado QLAB: Python Intermedio 2026 y CifraVerificada), una demo del dashboard de la Tarea 3 y mis publicaciones.
 
 ## Licencia
 
