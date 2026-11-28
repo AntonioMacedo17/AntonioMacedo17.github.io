@@ -35,7 +35,9 @@ img { max-width: 100%; display: block; }
 .foto { width: 200px; height: 200px; border-radius: 50%; object-fit: cover; object-position: 50% 45%; border: 4px solid var(--bg); box-shadow: 0 0 0 2px var(--accent); }
 .kicker { margin: 0 0 6px; text-transform: uppercase; letter-spacing: .08em; font-size: .8rem; font-weight: 700; color: var(--accent); }
 h1 { margin: 0 0 10px; overflow-wrap: break-word; font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.8rem, 5vw, 2.8rem); line-height: 1.15; }
-.bio { margin: 0 0 20px; max-width: 62ch; font-size: 1.08rem; color: var(--ink); }
+.bio { margin: 0 0 8px; max-width: 62ch; font-size: 1.08rem; color: var(--ink); }
+.correo { margin: 0 0 20px; font-size: 1.08rem; color: var(--ink); overflow-wrap: anywhere; }
+.correo-dir { -webkit-user-select: all; user-select: all; }
 .links { display: flex; flex-wrap: wrap; gap: 10px; }
 .btn {
   display: inline-block; padding: 9px 16px; border-radius: 6px; font-weight: 600; text-decoration: none;
